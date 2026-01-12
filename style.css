@@ -1,0 +1,221 @@
+* {
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f5f5f7;
+  color: #1d1d1f;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  text-align: center;
+  padding: 96px 16px 72px;
+}
+
+.hero picture img {
+  display: block;
+  margin: 0 auto 48px;
+  width: auto;
+  max-width: 640px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 600;
+  line-height: 1.05;
+  margin-bottom: 22px;
+}
+
+.hero p {
+  max-width: 720px;
+  margin: 0 auto;
+  font-size: 17px;
+  line-height: 1.3;
+  color: #6e6e73;
+}
+
+/* ================= GRID ================= */
+
+.cards {
+  max-width: 1120px;
+  margin: auto;
+  padding: 0 16px 96px;
+  display: grid;
+  gap: 28px;
+}
+
+@media (min-width: 734px) {
+  .cards {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* ================= CARD ================= */
+
+.card {
+  background: white;
+  border-radius: 28px;
+  padding: 48px 40px 40px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.dark {
+  background: #000;
+  color: #fff;
+}
+
+.light {
+  background: #fff;
+}
+
+.card h3 {
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0.7;
+  margin-bottom: 6px;
+}
+
+.card h2 {
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.15;
+  margin-bottom: 10px;
+}
+
+.price {
+  font-size: 15px;
+  color: #6e6e73;
+}
+
+/* ================= Buttons ================= */
+
+.actions {
+  margin-top: 18px;
+}
+
+button {
+  background: #0071e3;
+  color: #fff;
+  border: none;
+  padding: 9px 20px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.actions a {
+  margin-left: 14px;
+  color: #0071e3;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+/* ================= Images ================= */
+
+.card picture img {
+  width: 100%;
+  max-width: 440px;
+  margin: 36px auto 0;
+  display: block;
+}
+
+/* Dark HomePod card overlaps bottom like Apple */
+.dark picture img {
+  margin-bottom: -56px;
+}
+
+/* ================= ICONS ================= */
+
+#icon {
+  width: 44px;
+  margin: 0 auto 12px;
+  display: block;
+}
+
+/* ================= Figma full-bleed images ================= */
+/* HomePod & HomePod mini */
+
+.cards .card:nth-child(1) picture img,
+.cards .card:nth-child(2) picture img {
+  width: calc(100% + 80px);
+  max-width: none;
+  margin-left: -40px;
+  margin-right: -40px;
+  margin-top: 36px;
+  margin-bottom: -56px;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 1067px) {
+  .hero picture img {
+    max-width: 520px;
+  }
+
+  .hero h1 {
+    font-size: 44px;
+  }
+
+  .card h2 {
+    font-size: 28px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 733px) {
+  .hero {
+    padding: 64px 16px 56px;
+  }
+
+  .hero picture img {
+    max-width: 300px;
+    margin-bottom: 32px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 15px;
+    max-width: 320px;
+  }
+
+  .cards {
+    padding-bottom: 64px;
+  }
+
+  .card {
+    padding: 32px 20px;
+  }
+
+  .card h2 {
+    font-size: 22px;
+  }
+
+  .card picture img {
+    max-width: 300px;
+    margin-top: 28px;
+  }
+
+  .dark picture img {
+    margin-bottom: -32px;
+  }
+
+  /* Mobile full-bleed images */
+  .cards .card:nth-child(1) picture img,
+  .cards .card:nth-child(2) picture img {
+    width: calc(100% + 40px);
+    margin-left: -20px;
+    margin-right: -20px;
+    margin-bottom: -32px;
+  }
+}
